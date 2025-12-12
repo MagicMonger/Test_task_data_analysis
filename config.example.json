@@ -1,0 +1,19 @@
+{
+  "target_orgs": 200,
+  "okved": "73",
+  "year": "2024",
+  "page_size": 20,
+  "max_pages": 10,
+  "min_delay": 1.0,
+  "max_delay": 2.0,
+  "data_paths": {
+    "raw": "data/raw/",
+    "interim": "data/interim/"
+  },
+  "output_paths": {
+    "csv": "data/companies.csv",
+  },
+  "source_urls": {
+    "search": "https://bo.nalog.gov.ru/search?allFieldsMatch=false&okved=73&period=2024"
+  }
+}
