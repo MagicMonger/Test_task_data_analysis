@@ -1,4 +1,4 @@
-# Test_tast_BTL
+# Data_analysis_tax_service
 MagicMonger, 2025
 
 Сбор, обработка и анализ финансовых данных рекламных агентств (ОКВЭД 73) в России.
